@@ -1,10 +1,10 @@
 {
   "testflight": {
     "version": "1.0",
-    "build": 2,
+    "build": 3,
     "notes": {
-      "en": ["The game now tells you when a new version is out."],
-      "ru": ["Игра теперь сама скажет, когда выйдет новая версия."]
+      "en": ["The screen can be locked or flipped in Settings.", "All ten chapters are open: 100 levels."],
+      "ru": ["Экран можно закрепить или перевернуть в настройках.", "Открыты все десять глав: 100 уровней."]
     }
   }
 }
