@@ -1,0 +1,10 @@
+{
+  "testflight": {
+    "version": "1.0",
+    "build": 1,
+    "notes": {
+      "en": ["The first test version: 30 levels in three chapters."],
+      "ru": ["Первая тестовая версия: 30 уровней в трёх главах."]
+    }
+  }
+}
