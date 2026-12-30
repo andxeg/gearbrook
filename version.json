@@ -1,10 +1,12 @@
 {
   "testflight": {
     "version": "1.0",
-    "build": 3,
+    "build": 4,
     "notes": {
-      "en": ["The screen can be locked or flipped in Settings.", "All ten chapters are open: 100 levels."],
-      "ru": ["Экран можно закрепить или перевернуть в настройках.", "Открыты все десять глав: 100 уровней."]
+      "en": ["New calm music.", "New levels in chapters 4, 8, 9 and 10.", "Fixed: solved levels no longer disappear."],
+      "ru": ["Новая спокойная музыка.", "Новые уровни в главах 4, 8, 9 и 10.", "Исправлено: пройденные уровни больше не пропадают."],
+      "es": ["Música nueva y tranquila.", "Niveles nuevos en los capítulos 4, 8, 9 y 10.", "Corregido: los niveles resueltos ya no desaparecen."],
+      "pt": ["Música nova e calma.", "Fases novas nos capítulos 4, 8, 9 e 10.", "Corrigido: as fases resolvidas não somem mais."]
     }
   }
 }
